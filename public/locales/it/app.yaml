@@ -1,0 +1,22 @@
+header:
+  title1: "🦉LinguaCards"
+  title2: "Flashcard di vocabolario alternative a Duolingo"
+
+languageSelector:
+  native: "La mia lingua madre:"
+  target: "Voglio imparare:"
+  comingSoon: "Prossimamente"
+
+button:
+  drawCard: "Pesca una carta"
+  drawing: "Estrazione in corso..."
+  nextWord: "Prossima parola"
+
+flashcard:
+  exampleSentence: "Frase di esempio:"
+  memoryTip: "Suggerimento di memoria"
+  relatedWords: "Parole correlate:"
+  synonyms: "Sinonimi:"
+  pronunciation:
+    uk: "Britannico"
+    us: "Americano"

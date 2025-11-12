@@ -14,3 +14,28 @@ languages:
     name: "Japanese"
     nativeName: "日本語"
     flag: "🇯🇵"
+  ko:
+    code: "ko"
+    name: "Korean"
+    nativeName: "한국어"
+    flag: "🇰🇷"
+  fr:
+    code: "fr"
+    name: "French"
+    nativeName: "Français"
+    flag: "🇫🇷"
+  it:
+    code: "it"
+    name: "Italian"
+    nativeName: "Italiano"
+    flag: "🇮🇹"
+  es:
+    code: "es"
+    name: "Spanish"
+    nativeName: "Español"
+    flag: "🇪🇸"
+  de:
+    code: "de"
+    name: "German"
+    nativeName: "Deutsch"
+    flag: "🇩🇪"

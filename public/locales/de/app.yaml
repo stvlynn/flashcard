@@ -1,0 +1,22 @@
+header:
+  title1: "🦉LinguaCards"
+  title2: "Vokabelkarten als Alternative zu Duolingo"
+
+languageSelector:
+  native: "Meine Muttersprache:"
+  target: "Ich möchte lernen:"
+  comingSoon: "Demnächst verfügbar"
+
+button:
+  drawCard: "Karte ziehen"
+  drawing: "Ziehen..."
+  nextWord: "Nächstes Wort"
+
+flashcard:
+  exampleSentence: "Beispielsatz:"
+  memoryTip: "Merktipp"
+  relatedWords: "Verwandte Wörter:"
+  synonyms: "Synonyme:"
+  pronunciation:
+    uk: "Britisch"
+    us: "Amerikanisch"

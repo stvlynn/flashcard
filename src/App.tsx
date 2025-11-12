@@ -37,13 +37,16 @@ const App = () => {
     const { t, currentLanguage } = useLanguage();
 
     const nativeLanguages = [
-      'Japanese',
+      'English',
       'Chinese',
+      'Japanese',
       'Korean',
       'French',
-      'Spanish'
+      'Italian',
+      'Spanish',
+      'German',
     ];
-    const targetLanguages = ['English', 'Coming soon'];
+    const targetLanguages = ['English', 'Chinese', 'Japanese', 'Korean','French', 'Italian', 'Spanish', 'German', 'Coming soon'];
 
     const fetchFlashcard = async () => {
       setLoading(true);
