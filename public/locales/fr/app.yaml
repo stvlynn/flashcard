@@ -1,0 +1,22 @@
+header:
+  title1: "🦉LinguaCards"
+  title2: "Cartes mémoire de vocabulaire alternatives à Duolingo"
+
+languageSelector:
+  native: "Ma langue maternelle :"
+  target: "Je veux apprendre :"
+  comingSoon: "Bientôt disponible"
+
+button:
+  drawCard: "Tirer une carte"
+  drawing: "Tirage en cours..."
+  nextWord: "Mot suivant"
+
+flashcard:
+  exampleSentence: "Exemple :"
+  memoryTip: "Astuce de mémoire"
+  relatedWords: "Mots associés :"
+  synonyms: "Synonymes :"
+  pronunciation:
+    uk: "Britannique"
+    us: "Américain"

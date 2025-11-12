@@ -1,0 +1,22 @@
+header:
+  title1: "🦉LinguaCards"
+  title2: "듀오링고를 대체할 단어 플래시카드"
+
+languageSelector:
+  native: "나의 모국어:"
+  target: "학습할 언어:"
+  comingSoon: "곧 출시 예정"
+
+button:
+  drawCard: "카드 뽑기"
+  drawing: "뽑는 중..."
+  nextWord: "다음 단어"
+
+flashcard:
+  exampleSentence: "예문:"
+  memoryTip: "암기 팁"
+  relatedWords: "관련 단어:"
+  synonyms: "유의어:"
+  pronunciation:
+    uk: "영국식"
+    us: "미국식"
